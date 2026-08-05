@@ -4,7 +4,7 @@
 
 # RTL-to-GDSII Implementation — `8 Bit Computer`
 
-<img width="1000" height="1000" alt="cpu_top" src="https://github.com/user-attachments/assets/f4067d79-61c8-43de-8c53-6c3925896d13" />
+![Cpu_top](https://github.com/navneetprasad1311/8-Bit-Computer-on-Librelane/blob/main/librecomp/reports/render/cpu_top.png)
 
 **Flow:** LibreLane (successor to OpenLane 2) &nbsp;|&nbsp; **PDK:** SkyWater SKY130 (`sky130A`) &nbsp;|&nbsp; **Standard Cell Library:** `sky130_fd_sc_hd`
 
