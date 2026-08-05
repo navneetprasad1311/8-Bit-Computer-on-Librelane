@@ -1,0 +1,152 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/navneet/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/28-openroad-globalplacement/cpu_top.odb'…
+Reading design constraints file at '/home/navneet/Desktop/librecomp/cons/signoff.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO RSZ-0027] Inserted 17 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.
+[INFO RSZ-0028] Inserted 14 sky130_fd_sc_hd__clkdlybuf4s25_1 output buffers.
++ repair_design -verbose -max_wire_length 0 -slew_margin 20 -cap_margin 20
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       792
+       10 |     +0.0% |       0 |       0 |             0 |       782
+       20 |     +0.0% |       0 |       0 |             0 |       772
+       30 |     +0.0% |       0 |       0 |             0 |       762
+       40 |     +0.0% |       0 |       0 |             0 |       752
+       50 |     +0.0% |       0 |       0 |             0 |       742
+       60 |     +0.0% |       0 |       0 |             0 |       732
+       70 |     +0.0% |       0 |       0 |             0 |       722
+       80 |     +0.0% |       0 |       0 |             0 |       712
+       90 |     +0.0% |       0 |       0 |             0 |       702
+      100 |     +0.0% |       0 |       0 |             0 |       692
+      110 |     +0.0% |       0 |       0 |             0 |       682
+      120 |     +0.0% |       0 |       0 |             0 |       672
+      130 |     +0.0% |       0 |       0 |             0 |       662
+      140 |     +0.0% |       0 |       0 |             0 |       652
+      150 |     +0.0% |       0 |       0 |             0 |       642
+      160 |     +0.0% |       0 |       0 |             0 |       632
+      170 |     +0.0% |       0 |       0 |             0 |       622
+      180 |     +0.0% |       0 |       0 |             0 |       612
+      190 |     +0.0% |       0 |       0 |             0 |       602
+      200 |     +0.0% |       0 |       0 |             0 |       592
+      210 |     +0.0% |       0 |       0 |             0 |       582
+      220 |     +0.0% |       0 |       0 |             0 |       572
+      230 |     +0.0% |       0 |       0 |             0 |       562
+      240 |     +0.0% |       0 |       0 |             0 |       552
+      250 |     +0.0% |       0 |       0 |             0 |       542
+      260 |     +0.0% |       0 |       0 |             0 |       532
+      270 |     +0.0% |       0 |       0 |             0 |       522
+      280 |     +0.0% |       0 |       0 |             0 |       512
+      290 |     +0.0% |       0 |       0 |             0 |       502
+      300 |     +0.0% |       0 |       0 |             0 |       492
+      310 |     +0.0% |       0 |       0 |             0 |       482
+      320 |     +0.0% |       0 |       0 |             0 |       472
+      330 |     +0.0% |       0 |       0 |             0 |       462
+      340 |     +0.0% |       0 |       0 |             0 |       452
+      350 |     +0.0% |       0 |       0 |             0 |       442
+      360 |     +0.0% |       0 |       0 |             0 |       432
+      370 |     +0.0% |       0 |       0 |             0 |       422
+      380 |     +0.0% |       0 |       0 |             0 |       412
+      390 |     +0.0% |       0 |       0 |             0 |       402
+      400 |     +0.0% |       0 |       0 |             0 |       392
+      410 |     +0.0% |       0 |       0 |             0 |       382
+      420 |     +0.0% |       0 |       0 |             0 |       372
+      430 |     +0.0% |       0 |       0 |             0 |       362
+      440 |     +0.0% |       0 |       0 |             0 |       352
+      450 |     +0.0% |       0 |       0 |             0 |       342
+      460 |     +0.0% |       0 |       0 |             0 |       332
+      470 |     +0.0% |       0 |       0 |             0 |       322
+      480 |     +0.0% |       0 |       0 |             0 |       312
+      490 |     +0.0% |       0 |       0 |             0 |       302
+      500 |     +0.0% |       0 |       0 |             0 |       292
+      510 |     +0.0% |       0 |       0 |             0 |       282
+      520 |     +0.0% |       0 |       0 |             0 |       272
+      530 |     +0.0% |       0 |       0 |             0 |       262
+      540 |     +0.0% |       0 |       0 |             0 |       252
+      550 |     +0.0% |       0 |       0 |             0 |       242
+      560 |     +0.0% |       0 |       0 |             0 |       232
+      570 |     +0.0% |       0 |       0 |             0 |       222
+      580 |     +0.0% |       0 |       0 |             0 |       212
+      590 |     +0.0% |       0 |       0 |             0 |       202
+      600 |     +0.0% |       0 |       0 |             0 |       192
+      610 |     +0.0% |       0 |       0 |             0 |       182
+      620 |     +0.0% |       0 |       0 |             0 |       172
+      630 |     +0.0% |       0 |       0 |             0 |       162
+      640 |     +0.0% |       0 |       0 |             0 |       152
+      650 |     +0.0% |       0 |       0 |             0 |       142
+      660 |     +0.0% |       0 |       0 |             0 |       132
+      670 |     +0.0% |       0 |       0 |             0 |       122
+      680 |     +0.0% |       0 |       0 |             0 |       112
+      690 |     +0.0% |       0 |       0 |             0 |       102
+      700 |     +0.0% |       0 |       0 |             0 |        92
+      710 |     +0.0% |       0 |       0 |             0 |        82
+      720 |     +0.0% |       0 |       0 |             0 |        72
+      730 |     +0.0% |       0 |       0 |             0 |        62
+      740 |     +0.0% |       0 |       0 |             0 |        52
+      750 |     +0.0% |       0 |       0 |             0 |        42
+      760 |     +0.0% |       0 |       0 |             0 |        32
+      770 |     +0.0% |       0 |       0 |             0 |        22
+      780 |     +0.3% |       2 |       2 |             2 |        12
+      790 |     +0.3% |       2 |       2 |             2 |         2
+    final |     +0.3% |       2 |       2 |             2 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 2 slew violations.
+[INFO RSZ-0036] Found 2 capacitance violations.
+[INFO RSZ-0039] Resized 2 instances.
+[INFO RSZ-0038] Inserted 2 buffers in 2 nets.
+[WARNING RSZ-0020] found 2 floating nets.
+ vdd
+ vss
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement       2836.6 u
+average displacement        2.4 u
+max displacement           18.0 u
+original HPWL           18381.2 u
+legalized HPWL          20995.1 u
+delta HPWL                   14 %
+
+[INFO DPL-0020] Mirrored 190 instances
+[INFO DPL-0021] HPWL before           20995.1 u
+[INFO DPL-0022] HPWL after            20661.2 u
+[INFO DPL-0023] HPWL delta               -1.6 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 132 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               108     405.39
+  Tap cell                                308     385.37
+  Timing Repair Buffer                     33     346.58
+  Inverter                                 14      52.55
+  Sequential cell                         185    4860.91
+  Multi-Input combinational cell          544    5393.92
+  Total                                  1192   11444.73
+Writing OpenROAD database to '/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/32-openroad-repairdesignpostgpl/cpu_top.odb'…
+Writing netlist to '/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/32-openroad-repairdesignpostgpl/cpu_top.nl.v'…
+Writing powered netlist to '/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/32-openroad-repairdesignpostgpl/cpu_top.pnl.v'…
+Writing layout to '/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/32-openroad-repairdesignpostgpl/cpu_top.def'…
+Writing timing constraints to '/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/32-openroad-repairdesignpostgpl/cpu_top.sdc'…

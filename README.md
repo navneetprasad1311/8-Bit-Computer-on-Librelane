@@ -241,15 +241,16 @@ Per-stage runtime is not captured in the exported `metrics.csv`/`metrics.json`; 
 
 ```
 .
-├── config.json               # LibreLane flow configuration
-├── *.v                      # RTL sources (VERILOG_FILES: dir::*.v)
+   
+├── src/
+│   ├── config.json            # LibreLane flow configuration
+│   ├── *.v		       # RTL sources (VERILOG_FILES: dir::*.v)
 ├── cons/
 │   ├── signoff.sdc            # Timing constraints (PNR_SDC_FILE / SIGNOFF_SDC_FILE)
-│   └── pin_order.cfg          # Fixed I/O pin placement (IO_PIN_ORDER_CFG)
-├── signoff/
-│   ├── metrics.json            # Full LibreLane run metrics
-│   └── metrics.csv
-├── runs/                    # LibreLane flow outputs (synthesis, PnR, GDS, reports)
+│   └── pin_order.cfg          # Fixed I/O pin placement (IO_PIN_ORDER_CFG)                    
+├── reports/		       # Reports
+│   ├── metrics.csv            
+│   ├── gds,spef,lef,lib...
 └── README.md
 ```
 

@@ -1,0 +1,11 @@
+{
+	"design_powergrid__voltage__worst__net:vdd__corner:nom_tt_025C_1v80": 1.79983,
+	"design_powergrid__drop__average__net:vdd__corner:nom_tt_025C_1v80": 1.79996,
+	"design_powergrid__drop__worst__net:vdd__corner:nom_tt_025C_1v80": 0.000166825,
+	"design_powergrid__voltage__worst__net:vss__corner:nom_tt_025C_1v80": 0.000154851,
+	"design_powergrid__drop__average__net:vss__corner:nom_tt_025C_1v80": 4.17276e-05,
+	"design_powergrid__drop__worst__net:vss__corner:nom_tt_025C_1v80": 0.000154851,
+	"flow__warnings__count": 0,
+	"flow__errors__count": 0,
+	"flow__warnings__type_count": 0
+}

@@ -1,0 +1,8 @@
+
+27. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\cpu_top.\sw_data' from process `\cpu_top.$proc$/home/navneet/Desktop/librecomp/src/cpu_top.v:66$2'.
+No latch inferred for signal `\cpu_top.\inp_data' from process `\cpu_top.$proc$/home/navneet/Desktop/librecomp/src/cpu_top.v:66$2'.
+No latch inferred for signal `\alu.\w' from process `\alu.$proc$/home/navneet/Desktop/librecomp/src/alu.v:7$54'.
+No latch inferred for signal `\ctrl_unit.\ctrl_wd' from process `\ctrl_unit.$proc$/home/navneet/Desktop/librecomp/src/ctrl_unit.v:55$48'.
+No latch inferred for signal `\cpu_core.\bus_mux' from process `\cpu_core.$proc$/home/navneet/Desktop/librecomp/src/cpu_core.v:202$28'.
+No latch inferred for signal `\RAM.$mem2reg_rd$\memory$/home/navneet/Desktop/librecomp/src/RAM.v:29$5_DATA' from process `\RAM.$proc$/home/navneet/Desktop/librecomp/src/RAM.v:29$24'.

@@ -1,0 +1,9 @@
+{
+    "json_h": "/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/05-yosys-jsonheader/cpu_top.h.json",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 0,
+        "design__inferred_latch__count": 0
+    }
+}

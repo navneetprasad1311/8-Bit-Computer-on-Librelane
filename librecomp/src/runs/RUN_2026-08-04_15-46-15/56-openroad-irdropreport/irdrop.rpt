@@ -1,0 +1,26 @@
++ analyze_power_grid -net vdd -voltage_file /home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/56-openroad-irdropreport/net-vdd.csv
+[INFO PSM-0040] All shapes on net vdd are connected.
+########## IR report #################
+Net              : vdd
+Corner           : nom_tt_025C_1v80
+Total power      : 3.04e-03 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 4.36e-05 V
+Worstcase IR drop: 1.67e-04 V
+Percentage drop  : 0.01 %
+######################################
++ analyze_power_grid -net vss -voltage_file /home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/56-openroad-irdropreport/net-vss.csv
+[INFO PSM-0040] All shapes on net vss are connected.
+########## IR report #################
+Net              : vss
+Corner           : nom_tt_025C_1v80
+Total power      : 3.04e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.55e-04 V
+Average voltage  : 4.17e-05 V
+Average IR drop  : 4.17e-05 V
+Worstcase IR drop: 1.55e-04 V
+Percentage drop  : 0.01 %
+######################################

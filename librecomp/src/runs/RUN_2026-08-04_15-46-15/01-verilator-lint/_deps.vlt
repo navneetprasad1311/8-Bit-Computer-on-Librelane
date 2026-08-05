@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/tmp/b0c6be8178b84c66a7fae926ff71dcd6.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/navneet/Desktop/librecomp/src/runs/RUN_2026-08-04_15-46-15/tmp/b0c6be8178b84c66a7fae926ff71dcd6.bb.v"
